@@ -1,0 +1,63 @@
+{
+  "name": "financa-clara",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "node scripts/run-e2e.mjs",
+    "seed:e2e": "tsx scripts/seed-e2e.ts",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "password:hash": "tsx scripts/hash-password.ts",
+    "auth:unlock": "tsx scripts/unlock-login.ts",
+    "pluggy:check": "tsx scripts/check-pluggy.ts",
+    "pluggy:webhooks": "tsx scripts/configure-pluggy-webhooks.ts",
+    "data:refine": "tsx scripts/refine-data.ts",
+    "sync": "tsx scripts/sync.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.2",
+    "better-sqlite3": "13.0.3",
+    "clsx": "2.1.1",
+    "exceljs": "4.4.0",
+    "lucide-react": "0.544.0",
+    "next": "16.3.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-pluggy-connect": "2.12.0",
+    "recharts": "3.10.1",
+    "server-only": "0.0.1",
+    "zod": "4.1.11"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/better-sqlite3": "7.6.13",
+    "@types/node": "24.7.2",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.3.6",
+    "prettier": "3.6.2",
+    "tsx": "4.20.6",
+    "typescript": "6.0.3",
+    "vitest": "5.0.2"
+  },
+  "overrides": {
+    "uuid": "11.1.1"
+  },
+  "allowScripts": {
+    "better-sqlite3@13.0.3": true,
+    "esbuild@0.25.12": true,
+    "unrs-resolver@1.12.2": true
+  }
+}

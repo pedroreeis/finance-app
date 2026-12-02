@@ -1,0 +1,16 @@
+[Unit]
+Description=Backup diario do SQLite do Financa Clara
+
+[Service]
+Type=oneshot
+User=financa-clara
+Group=financa-clara
+EnvironmentFile=/etc/financa-clara/financa-clara.env
+ExecStart=/usr/bin/bash /opt/financa-clara/current/deploy/scripts/backup.sh
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/financa-clara /var/backups/financa-clara
+PrivateNetwork=true

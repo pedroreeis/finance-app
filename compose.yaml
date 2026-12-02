@@ -1,0 +1,13 @@
+services:
+  finance:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      DATABASE_PATH: /app/data/finance.db
+      NODE_ENV: production
+    volumes:
+      - ./data:/app/data

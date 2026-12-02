@@ -1,0 +1,11 @@
+node_modules
+.next
+.next-e2e
+.env
+.env.local
+data/*.db
+data/*.db-*
+coverage
+playwright-report
+test-results
+*.log

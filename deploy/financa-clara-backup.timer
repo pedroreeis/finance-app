@@ -1,0 +1,10 @@
+[Unit]
+Description=Agenda o backup diario do Financa Clara
+
+[Timer]
+OnCalendar=*-*-* 03:40:00 America/Sao_Paulo
+RandomizedDelaySec=15m
+Persistent=true
+
+[Install]
+WantedBy=timers.target
